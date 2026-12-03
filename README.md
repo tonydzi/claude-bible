@@ -125,7 +125,7 @@ record of how far this has come. (It used to promise "a release twice a week, Mo
 was a cadence, and between 4 July and 4 August it was not kept once. A rule tied to the work is
 keepable; a rule tied to the calendar was not.)
 
-**Now — [v0.1.3](https://github.com/tonydzi/claude-bible/releases).** The
+**Now — the [latest release](https://github.com/tonydzi/claude-bible/releases/latest).** The
 governance skeleton (rule anatomy, frontmatter schema, precedence, routing tree, declined-decisions
 journal, objection sparring), the templates, the docs site, and a roadmap where every open row is
 a claimable issue.
@@ -134,7 +134,7 @@ a claimable issue.
 the memory index-vs-body discipline (#1), the test-after-build gate (#2), the declined-decisions
 revisit/OVERTURN mechanics (#3), the taste gate (#4) and history-aware CRM drafting (#5). Two
 rows already left as their own repos —
-[claude-consensus](https://github.com/tonydzi/claw-consensus) and
+[claw-consensus](https://github.com/tonydzi/claw-consensus) and
 [agent-leash](https://github.com/tonydzi/agent-leash) — which is what the
 roadmap is for. See [CHANGELOG.md](CHANGELOG.md) for what shipped when.
 

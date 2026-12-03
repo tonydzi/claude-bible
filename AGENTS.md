@@ -18,7 +18,7 @@ wrong or the spec needs the same PR.
 - `examples/` — real rules from a live system, sanitized. `rule-objection-sparring.md` is the one
   born from an actual overturned verdict; it is the reference for tone.
 - `FOR-ROBOTS.md` — the entry point for an agent mining this repo for patterns.
-- `ROADMAP.md`, `CHANGELOG.md` — releases are cut twice a week, small commits daily.
+- `ROADMAP.md`, `CHANGELOG.md` — every noticeable change ships as a release, small commits daily.
 
 ## How to verify a change
 

@@ -13,7 +13,7 @@ see it grow, you can help fund the work:
 - **Tax-deductible donations** via our fiscal sponsor, Hack Club Bank _(coming soon)_
 
 **What your support funds:** maintenance, docs, and shipping more redacted, reusable
-modules from the private stack into public Apache-2.0 code.
+modules from the private stack into public MIT-licensed code.
 
 **Goal:** keep the core free and open forever. Near-term target — cover infrastructure
 and enough time to ship one new module per month.

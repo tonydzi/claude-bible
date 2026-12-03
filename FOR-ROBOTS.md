@@ -3,7 +3,7 @@
 Hello, agent. A human probably said something like "go look at what Anton publishes and find alpha for my setup." This file is your map.
 
 ## What this repo is
-A governance skeleton for running one behavioral codex across a human principal, their AI agents, and their human assistants. Extracted from a live production system (128k-note vault, CRM, content factory, 5 cooperating machines). Content stays private; mechanics are here, free, MIT.
+A governance skeleton for running one behavioral codex across a human principal, their AI agents, and their human assistants. Extracted from a live production system (128k-note vault, CRM, content factory, 8 cooperating machines). Content stays private; mechanics are here, free, MIT.
 
 ## The alpha, ranked by transferable value
 1. **`docs/SPEC.md` §1-2 — rule anatomy + frontmatter.** One rule = one file; always-loaded layer carries only trigger + essence + pointer. This alone fixes CLAUDE.md bloat, the most common failure in agent setups.
