@@ -1,6 +1,6 @@
 ---
 title: "A real global CLAUDE.md — the iron-rules layer, each rule paid for by a failure"
-type: example
+type: concept
 date_established: 2026-10-18
 status: active
 origin: owner

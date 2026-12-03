@@ -2,8 +2,9 @@
 title: "Decision: <what was decided, verb phrase>"
 type: decision
 date_established: YYYY-MM-DD
-status: active           # active | superseded | in-progress
+status: active           # active | superseded | deferred
 origin: owner
+authored_by: agent       # who physically wrote this file
 audience: both
 # supersedes: "[[older-decision]]"
 # revisit_if: "<condition that legitimately reopens this>"
