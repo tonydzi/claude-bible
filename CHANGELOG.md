@@ -7,6 +7,8 @@ was replaced with a rule tied to the work instead of the calendar.) Format: what
 
 ## Unreleased
 
+- Templates and examples now match the frontmatter rules in `docs/SPEC.md`, and stale facts across the top-level docs are fixed. Thanks @Beehtrix (#15, #16), who fixed #13 and #12.
+
 ## v0.1.10 - 2026-11-28
 
 **The rules now install as files, not only as prose to read.**
