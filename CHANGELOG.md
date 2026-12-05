@@ -7,7 +7,10 @@ was replaced with a rule tied to the work instead of the calendar.) Format: what
 
 ## Unreleased
 
+## v0.1.11 - 2026-12-05
+
 - Templates and examples now match the frontmatter rules in `docs/SPEC.md`, and stale facts across the top-level docs are fixed. Thanks @Beehtrix (#15, #16), who fixed #13 and #12.
+- `docs/publishing-agent-instructions.md`: a source-linked guide to publishing agent instructions, plus an optional worksheet in `templates/project-agent-instructions.md` (#10).
 
 ## v0.1.10 - 2026-11-28
 
