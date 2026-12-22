@@ -14,7 +14,8 @@ wrong or the spec needs the same PR.
 ## Layout
 
 - `docs/SPEC.md` — rule anatomy, frontmatter schema, precedence, the routing tree.
-- `templates/rule-template.md`, `decision-memo-template.md`, `declined-decisions-template.md`.
+- `templates/rule-template.md`, `decision-memo-template.md`, `declined-decisions-template.md`,
+  `project-agent-instructions.md`.
 - `examples/` — real rules from a live system, sanitized. `rule-objection-sparring.md` is the one
   born from an actual overturned verdict; it is the reference for tone.
 - `FOR-ROBOTS.md` — the entry point for an agent mining this repo for patterns.

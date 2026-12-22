@@ -1,5 +1,5 @@
 ---
-title: "A real global CLAUDE.md — the iron-rules layer, each rule paid for by a failure"
+title: "A real global CLAUDE.md — the iron-rules layer, 14 of 20 rules shown with the failure that paid for them"
 type: concept
 date_established: 2026-10-18
 status: active
@@ -13,7 +13,7 @@ audience: both
 > Sanitized excerpt from a live `~/.claude/CLAUDE.md` (v7.11, about 100 KB, Russian original)
 > that runs one operator, an AI co-founder agent, and an 8-machine fleet. Names, chat ids,
 > paths and secrets are removed. What stays is the shape: **20 short rules at the very top,
-> each one tied to a dated, real failure.** The bodies live elsewhere (the Bible, skills, hooks);
+> 14 of them shown with the real failure or operator quote behind them.** The bodies live elsewhere (the Bible, skills, hooks);
 > this layer is what the agent reads first and must not lose.
 >
 > Source of the failures: we mined 2,350 operator messages written in caps, with swearing or
@@ -25,7 +25,8 @@ audience: both
 - **Short form first.** Each rule is one paragraph. When the body changes, the line here changes
   in the same edit. A contradiction between this layer and a body is a bug in the file: name it
   out loud and follow the narrower rule.
-- **Every rule carries its receipt.** The ⚠️ line is the failure that paid for it. A rule that
+- **A rule should carry its receipt.** The ⚠️ line is the failure or operator quote that paid for
+  it. 14 of the 20 rules below have one; rules 14, 15, 16, 18, 19 and 20 do not. A rule that
   cannot name its failure is a candidate for deletion.
 - **Rules point at doors.** Where a hook or script enforces the rule, the prose names it. Prose
   is advisory; the hook is what actually fires.

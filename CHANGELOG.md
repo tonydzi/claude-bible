@@ -7,6 +7,8 @@ was replaced with a rule tied to the work instead of the calendar.) Format: what
 
 ## Unreleased
 
+- Docs corrected: there are four templates, not three, and 14 of the 20 iron rules (not all) show the failure or quote behind them.
+
 ## v0.1.11 - 2026-12-05
 
 - Templates and examples now match the frontmatter rules in `docs/SPEC.md`, and stale facts across the top-level docs are fixed. Thanks @Beehtrix (#15, #16), who fixed #13 and #12.

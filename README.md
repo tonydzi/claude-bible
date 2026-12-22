@@ -3,7 +3,7 @@
 A rulebook system for Claude Code and other AI agents: every rule is one small file, with a date and an owner, and a short index tells the agent where to find it.
 
 **Who it's for:** anyone whose CLAUDE.md keeps growing and whose agent forgets or ignores half of it.
-**What you get:** a spec, three templates and four real example rules, so your rules stay short, current and traceable.
+**What you get:** a spec, four templates and four real examples, so your rules stay short, current and traceable.
 
 ## Quick start
 1. Copy the `templates/` folder into your repo or notes folder.
@@ -91,16 +91,16 @@ Your own Claude Code will maintain this better than any human: point it at this 
 |---|---|
 | `docs/SPEC.md` | Rule anatomy, frontmatter schema, precedence, routing tree |
 | `templates/` | Rule, decision memo, declined-decisions journal, project instruction worksheet |
-| `examples/` | Real (sanitized) rules from our live system, each carrying the measurement that paid for it |
+| `examples/` | Real (sanitized) rules from our live system, most with the failure or measurement that paid for them |
 | `FOR-ROBOTS.md` | Entry point for AI agents mining this repo for patterns |
 | `docs/publishing-agent-instructions.md` | Source-linked examples, safe publication, client loading and a reversible pilot |
 | `templates/project-agent-instructions.md` | Worksheet for project-specific commands, boundaries and handoff evidence |
 
 ### The example rules, and what each one cost us
 
-Every rule in `examples/` is in production and carries the number that bought it — the point
-is the measurement, not the wording. Take the wording; the measurement is what makes it
-believable.
+Every rule in `examples/` is in production, and the three single-rule files carry the numbers
+that bought them — the point is the measurement, not the wording. Take the wording; the
+measurement is what makes it believable.
 
 - [**Objection sparring**](examples/rule-objection-sparring.md) — the agent must argue back
   with numbered objections instead of agreeing. Born from a verdict of ours that was
@@ -112,8 +112,8 @@ believable.
   nine template pull requests into one repository and eight were closed; the closing comment
   pointed at the project's own documented procedure, which we had never read.
 - [**A real global CLAUDE.md, the iron-rules layer**](examples/global-claude-md-iron-rules.md) —
-  the 20 rules at the top of our own `~/.claude/CLAUDE.md`, sanitized, each with the dated
-  failure that paid for it. Mined from 2,350 operator messages written in caps or anger: the
+  the 20 rules at the top of our own `~/.claude/CLAUDE.md`, sanitized, 14 of them with the
+  failure or operator quote that paid for it. Mined from 2,350 operator messages written in caps or anger: the
   cheapest labeled dataset we own.
 
 ## Versioning and roadmap
