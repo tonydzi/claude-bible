@@ -1,5 +1,5 @@
 ---
-title: "A real global CLAUDE.md — the iron-rules layer, 14 of 20 rules shown with the failure that paid for them"
+title: "A real global CLAUDE.md — the iron-rules layer, 14 of 20 rules shown with the failure or operator quote behind them"
 type: concept
 date_established: 2026-10-18
 status: active
